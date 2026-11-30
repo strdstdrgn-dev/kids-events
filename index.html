@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7a6b'/%3E%3Crect x='14' y='18' width='36' height='32' rx='5' fill='%23fff'/%3E%3Crect x='14' y='18' width='36' height='9' fill='%23fbeab8'/%3E%3Ccircle cx='26' cy='38' r='4' fill='%230e7a6b'/%3E%3C/svg%3E">
+<title>こどもおでかけ一覧</title>
+<style>
+:root{--bg:#f1f7f5;--ink:#1c2b29;--sub:#5b706c;--line:#d3e2de;--acc:#0e7a6b;--accbg:#d8f0ea;--free:#8a5a00;--freebg:#fbeab8;--cell:#fbfdfc;--sat:#2f5fa8;--sun:#b23b3b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14201e;--ink:#e6f1ee;--sub:#9db5b0;--line:#2b3f3b;--acc:#5fd0bd;--accbg:#1f3b36;--free:#f2cf6b;--freebg:#3d3217;--cell:#1a2826;--sat:#8fb4ee;--sun:#f09a9a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14201e;--ink:#e6f1ee;--sub:#9db5b0;--line:#2b3f3b;--acc:#5fd0bd;--accbg:#1f3b36;--free:#f2cf6b;--freebg:#3d3217;--cell:#1a2826;--sat:#8fb4ee;--sun:#f09a9a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hiragino Maru Gothic ProN","BIZ UDPGothic","Yu Gothic UI","Noto Sans JP",sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.7rem;margin:0;letter-spacing:.04em}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+#n{color:var(--acc);font-weight:700}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+button,select{font:inherit;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.views{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;padding:2px;margin-top:14px}
+.views button{border:0;padding:5px 16px}
+#sample{margin:12px 0;padding:10px 12px;border-left:4px solid var(--free);background:var(--freebg);color:var(--free);font-size:.9rem}
+/* リスト */
+.day{display:grid;grid-template-columns:3.6rem 1fr;gap:12px;padding:18px 0;border-top:1.5px solid var(--line)}
+.dt{text-align:center;line-height:1.15}
+.dt b{display:block;font-size:2.2rem;color:var(--acc)}
+.dt span{font-size:.8rem;color:var(--sub)}
+article+article{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line)}
+article p,article h2{margin:0}
+.tm{font-size:.85rem;color:var(--sub)}
+h2{font-size:1.08rem;line-height:1.4}
+.pl{font-size:.9rem;color:var(--sub)}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px!important}
+.tg span{font-size:.8rem;padding:2px 10px;border-radius:999px;background:var(--accbg);color:var(--acc)}
+.tg .free{background:var(--freebg);color:var(--free)}
+.tg .kd{background:transparent;border:1.5px solid var(--line);color:var(--sub)}
+article a{display:inline-block;margin-top:6px;font-size:.88rem;color:var(--acc)}
+.empty{padding:32px 0;color:var(--sub)}
+/* カレンダー */
+.mon{display:flex;align-items:center;justify-content:space-between;margin:14px 0 8px}
+.mon h2{font-size:1.25rem;margin:0}
+.mon button{padding:4px 14px;font-size:1.1rem;line-height:1.4}
+.mon button:disabled{opacity:.35;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.wk{text-align:center;font-size:.78rem;color:var(--sub);padding-bottom:2px}
+.wk:nth-child(6){color:var(--sat)}.wk:nth-child(7){color:var(--sun)}
+.cell{display:flex;flex-direction:column;align-items:stretch;gap:2px;min-height:3.6rem;padding:4px;border-radius:10px;border:1.5px solid var(--line);background:var(--cell);text-align:left;font-size:.9rem;line-height:1.2;overflow:hidden}
+.cell .d{font-weight:700}
+.cell.sat .d{color:var(--sat)}.cell.sun .d{color:var(--sun)}
+.cell.out{visibility:hidden}
+.cell.past{opacity:.45}
+.cell.none{background:transparent}
+.cell.today{border-color:var(--acc)}
+.cell.sel{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.cell.sel .d{color:var(--bg)}
+.cnt{align-self:flex-start;font-size:.72rem;font-weight:700;padding:0 7px;border-radius:999px;background:var(--accbg);color:var(--acc)}
+.cell.sel .cnt{background:var(--bg);color:var(--acc)}
+.ti{display:none;font-size:.7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--sub)}
+.cell.sel .ti{color:var(--bg)}
+@media (min-width:600px){.cell{min-height:5.6rem}.ti{display:block}}
+#dayhead{margin:20px 0 4px;font-size:1.15rem}
+#daylist{border-top:1.5px solid var(--line);padding-top:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<div class="head"><h1>こどもおでかけ</h1><span id="n"></span></div>
+<div class="views" role="group" aria-label="表示の切り替え">
+<button data-view="cal" class="on">カレンダー</button>
+<button data-view="list">リスト</button>
+</div>
+<div id="sample" hidden>サンプル表示です。収集スクリプトを実行すると、本物のイベントに置き換わります。</div>
+<div class="bar" id="rangebar" hidden>
+<button class="on" data-k="range" data-v="all">すべて</button>
+<button data-k="range" data-v="this">今週</button>
+<button data-k="range" data-v="next">来週</button>
+</div>
+<div class="bar">
+<button data-k="a2">2歳OK</button>
+<button data-k="a4">4歳OK</button>
+<button data-k="na">申込なし</button>
+<button data-k="reg" title="毎週のおはなし会や、期間中ずっと開いている展示など">毎週の定例も表示</button>
+<select id="ward" aria-label="区で絞り込む"></select>
+<select id="kind" aria-label="種類で絞り込む"></select>
+</div>
+<section id="cal">
+<div class="mon"><button id="prev" aria-label="前の月">‹</button><h2 id="mtitle"></h2><button id="next" aria-label="次の月">›</button></div>
+<div class="grid" id="grid"></div>
+<h2 id="dayhead"></h2>
+<div id="daylist"></div>
+</section>
+<div id="list" hidden></div>
+</main>
+<script>
+const EVENTS=/*EVENTS*/[
+{off:1,time:"10:30から11:00",title:"【サンプル】親子でリトミック",place:"サンプル児童館",ward:"中央区",target:"乳幼児(保護者同伴)",a2:1,a4:1,na:1,apply:"当日受付",url:"#",sample:1},
+{off:2,time:"14:00から15:00",title:"【サンプル】おはなし会",place:"サンプル図書館",ward:"江東区",target:"3歳以上",a2:0,a4:1,na:1,apply:"申込不要",url:"#",sample:1},
+{off:4,time:"10:00から12:00",title:"【サンプル】工作あそび",place:"サンプル子育てひろば",ward:"港区",target:"2歳から就学前",a2:1,a4:1,na:0,apply:"事前申込(定員20組)",url:"#",sample:1},
+{off:9,time:"11:00から11:30",title:"【サンプル】ベビーマッサージ",place:"サンプル児童館",ward:"千代田区",target:"0〜1歳",a2:0,a4:0,na:0,apply:"事前申込",url:"#",sample:1}
+]/*END*/;
+const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,"0");
+const T=new Date();T.setHours(0,0,0,0);
+const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+EVENTS.forEach(e=>{if(e.off!=null)e.date=ymd(add(T,e.off))});
+const TODAY=ymd(T);
+const dow=(T.getDay()+6)%7,endThis=ymd(add(T,6-dow)),endNext=ymd(add(T,13-dow));
+const st={range:"all",a2:0,a4:0,na:0,reg:0,kind:"",ward:"",view:"cal",ym:[T.getFullYear(),T.getMonth()],sel:TODAY},W="日月火水木金土";
+try{const v=localStorage.getItem("view");if(v==="list"||v==="cal")st.view=v}catch(_){}
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const byTime=(a,b)=>a.date.localeCompare(b.date)||(a.time||"").localeCompare(b.time||"");
+function ok(e,useRange){
+ if(useRange&&st.range==="this"&&e.date>endThis)return 0;
+ if(useRange&&st.range==="next"&&(e.date<=endThis||e.date>endNext))return 0;
+ if((st.a2&&!e.a2)||(st.a4&&!e.a4)||(st.na&&!e.na))return 0;
+ if(!st.reg&&e.regular)return 0;
+ if(st.kind&&(e.kind||"区の催し")!==st.kind)return 0;
+ return !st.ward||e.ward===st.ward;
+}
+const card=e=>`<article><p class="tm">${esc(e.time)}</p><h2>${esc(e.title)}</h2><p class="pl">${esc(e.place)}${e.place&&e.ward?"、":""}${esc(e.ward)}</p><p class="tg"><span class="kd">${esc(e.kind||"区の催し")}${e.regular?"・定例":""}</span><span>${esc(short(e.target,30))}</span><span class="${e.na?"free":""}">${esc(short(e.apply))}</span></p>${e.url&&e.url!=="#"?`<a href="${esc(e.url)}" target="_blank" rel="noopener">元のページを開く</a>`:""}</article>`;
+const label=k=>{const d=new Date(k+"T00:00:00");return `${d.getMonth()+1}月${d.getDate()}日(${W[d.getDay()]})`};
+
+function renderList(){
+ const list=EVENTS.filter(e=>ok(e,1)).sort(byTime);
+ $("#n").textContent=list.length+"件";
+ const g={};list.forEach(e=>(g[e.date]??=[]).push(e));
+ $("#list").innerHTML=Object.keys(g).map(k=>{
+  const d=new Date(k+"T00:00:00");
+  return `<section class="day"><div class="dt"><b>${d.getDate()}</b><span>${d.getMonth()+1}月${W[d.getDay()]}曜</span></div><div>`+g[k].map(card).join("")+`</div></section>`;
+ }).join("")||`<p class="empty">条件に合うイベントはありません。絞り込みをゆるめてみてください。</p>`;
+}
+
+function renderCal(){
+ const list=EVENTS.filter(e=>ok(e,0)).sort(byTime);
+ const g={};list.forEach(e=>(g[e.date]??=[]).push(e));
+ const [y,m]=st.ym,first=new Date(y,m,1),lastDay=new Date(y,m+1,0);
+ const cur=y===T.getFullYear()&&m===T.getMonth();
+ // 今月は今週の月曜日から5週間(月をまたいで)並べる。ほかの月はその月の1日から末日まで
+ const start=cur?add(T,-dow):first,end=cur?new Date(Math.max(lastDay,add(start,34))):lastDay;
+ const s0=ymd(start),s1=ymd(end),inView=list.filter(e=>e.date>=s0&&e.date<=s1);
+ $("#n").textContent=inView.length+"件";
+ $("#mtitle").textContent=cur&&end.getMonth()!==m?`${m+1}月${start.getDate()}日〜${end.getMonth()+1}月${end.getDate()}日`:`${y}年${m+1}月`;
+ $("#prev").disabled=cur;
+ const last=list.length?list[list.length-1].date:TODAY;
+ $("#next").disabled=s1>=last;
+ let h="月火水木金土日".split("").map(w=>`<div class="wk">${w}</div>`).join("");
+ if(!cur)for(let i=0;i<(first.getDay()+6)%7;i++)h+=`<div class="cell out" aria-hidden="true"></div>`;
+ for(let x=new Date(start);x<=end;x=add(x,1)){
+  const k=ymd(x),ev=g[k]||[],wd=x.getDay(),d=x.getDate();
+  const num=(d===1||k===s0)&&cur?`${x.getMonth()+1}/${d}`:d;
+  const cls=["cell",wd===6?"sat":"",wd===0?"sun":"",k<TODAY?"past":"",ev.length?"":"none",k===TODAY?"today":"",k===st.sel?"sel":""].join(" ");
+  h+=`<button class="${cls}" data-day="${k}" aria-pressed="${k===st.sel}" aria-label="${label(k)} ${ev.length}件"><span class="d">${num}</span>`+
+   (ev.length?`<span class="cnt">${ev.length}件</span>`+ev.slice(0,2).map(e=>`<span class="ti">${esc(e.title)}</span>`).join(""):"")+`</button>`;
+ }
+ $("#grid").innerHTML=h;
+ const sel=g[st.sel]||[];
+ $("#dayhead").textContent=`${label(st.sel)}のイベント`;
+ $("#daylist").innerHTML=sel.map(card).join("")||`<p class="empty">この日のイベントはありません。数字の付いた日を選んでください。</p>`;
+}
+
+function render(){
+ const cal=st.view==="cal";
+ $("#cal").hidden=!cal;$("#list").hidden=cal;$("#rangebar").hidden=cal;
+ document.querySelectorAll("[data-view]").forEach(b=>{b.classList.toggle("on",b.dataset.view===st.view);b.setAttribute("aria-pressed",b.dataset.view===st.view)});
+ cal?renderCal():renderList();
+}
+
+if(EVENTS.some(e=>e.sample))$("#sample").hidden=false;
+// 今日のイベントがなければ、最初にイベントがある日を選んでおく
+const firstDay=EVENTS.map(e=>e.date).filter(d=>d>=TODAY).sort()[0];
+if(firstDay&&!EVENTS.some(e=>e.date===TODAY)){st.sel=firstDay;const d=new Date(firstDay+"T00:00:00");st.ym=[d.getFullYear(),d.getMonth()]}
+const wards=[...new Set(EVENTS.map(e=>e.ward))];
+$("#ward").innerHTML='<option value="">すべての区・施設</option>'+wards.map(w=>`<option>${esc(w)}</option>`).join("");
+$("#ward").onchange=ev=>{st.ward=ev.target.value;render()};
+const kinds=[...new Set(EVENTS.map(e=>e.kind||"区の催し"))].sort();
+$("#kind").innerHTML='<option value="">すべての種類</option>'+kinds.map(k=>`<option>${esc(k)}</option>`).join("");
+$("#kind").onchange=ev=>{st.kind=ev.target.value;render()};
+$("#prev").onclick=()=>{const [y,m]=st.ym;st.ym=m?[y,m-1]:[y-1,11];render()};
+$("#next").onclick=()=>{const [y,m]=st.ym;st.ym=m===11?[y+1,0]:[y,m+1];render()};
+// 長すぎる説明文は短くして表示する(全文は元のページで)
+const short=(t,n=26)=>{t=String(t??"");return t.length>n?t.slice(0,n)+"…":t};
+document.addEventListener("click",ev=>{
+ const v=ev.target.closest("[data-view]");
+ if(v){st.view=v.dataset.view;try{localStorage.setItem("view",st.view)}catch(_){};render();return}
+ const day=ev.target.closest("[data-day]");
+ if(day){st.sel=day.dataset.day;render();if(matchMedia("(max-width:599px)").matches)$("#dayhead").scrollIntoView({behavior:"smooth",block:"start"});return}
+ const b=ev.target.closest("[data-k]");if(!b)return;
+ const k=b.dataset.k,val=b.dataset.v;
+ if(val){st[k]=val;document.querySelectorAll(`[data-k="${k}"]`).forEach(x=>x.classList.toggle("on",x===b))}
+ else{st[k]=st[k]?0:1;b.classList.toggle("on",!!st[k])}
+ render();
+});
+render();
+</script>
+</body>
+</html>

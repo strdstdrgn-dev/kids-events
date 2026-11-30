@@ -1,0 +1,56 @@
+# 毎朝 GitHub の上でイベントを集め直して、GitHub Pages に載せる。
+# 置き場所: リポジトリの .github/workflows/update.yml
+name: update-events
+
+on:
+  schedule:
+    - cron: "37 20 * * *"   # 毎朝5時37分(日本時間)。GitHub の時刻は日本より9時間遅い
+  workflow_dispatch:        # 「Run workflow」ボタンで手動でも動かせる
+
+permissions:
+  contents: write   # 集めた events.json をリポジトリに保存するため
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-events
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      # 前日に読んだページを使い回して速くする(イベントのページは20時間以内なら読み直さない)
+      - uses: actions/cache@v4
+        with:
+          path: cache
+          key: pages-${{ github.run_id }}
+          restore-keys: pages-
+      - run: python collect.py
+      # events.json をリポジトリに保存する。毎日の更新があると、GitHub が「使われていない」と判断して
+      # 毎朝の自動実行を止めること(60日動きがないと止まる)も防げる
+      - name: save events.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add events.json
+          git diff --cached --quiet || (git commit -m "イベント更新 $(date -u -d '+9 hours' +%Y-%m-%d)" && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
