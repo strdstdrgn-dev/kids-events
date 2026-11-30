@@ -1,21 +1,7 @@
 [
  {
-  "title": "令和8年度 港区小学校理科研究作品展",
-  "date": "2026-12-01",
-  "time": "",
-  "place": "みなと科学館",
-  "ward": "港区",
-  "target": "どなたでも",
-  "a2": 1,
-  "a4": 1,
-  "na": 1,
-  "apply": "当日直接会場へ。",
-  "url": "https://www.city.minato.tokyo.jp/kouhou/event/261111-rikakenkyusakuhin.html",
-  "kind": "科学館・博物館・美術館"
- },
- {
   "title": "郷土歴史館特別展「港区の洋風建築と洋家具」を開催します",
-  "date": "2026-12-01",
+  "date": "2026-11-30",
   "time": "",
   "place": "郷土歴史館2階特別展示室",
   "ward": "港区",
@@ -28,22 +14,37 @@
   "kind": "科学館・博物館・美術館"
  },
  {
-  "title": "東京クリスマスマーケット2026 in 新豊洲",
-  "date": "2026-12-01",
+  "title": "令和8年度 港区小学校理科研究作品展",
+  "date": "2026-11-30",
   "time": "",
-  "place": "江東区内(詳しくは元ページ)",
-  "ward": "江東区",
+  "place": "みなと科学館",
+  "ward": "港区",
+  "target": "どなたでも",
+  "a2": 1,
+  "a4": 1,
+  "na": 1,
+  "apply": "当日直接会場へ。",
+  "url": "https://www.city.minato.tokyo.jp/kouhou/event/261111-rikakenkyusakuhin.html",
+  "kind": "科学館・博物館・美術館"
+ },
+ {
+  "title": "詳しく見る",
+  "date": "2026-11-30",
+  "time": "",
+  "place": "東京スカイツリー",
+  "ward": "墨田区",
   "target": "対象は元ページで確認",
   "a2": 0,
   "a4": 0,
   "na": 0,
   "apply": "元ページで確認",
-  "url": "https://koto-kanko.jp/event/detail.php?eid=2385",
-  "kind": "まつり・季節の催し"
+  "url": "https://www.tokyo-skytree.jp/event/space-bar/",
+  "regular": 1,
+  "kind": "お店・商業施設"
  },
  {
   "title": "「障害者週間ポスター原画展」を開催します",
-  "date": "2026-12-01",
+  "date": "2026-11-30",
   "time": "06:00から23:00",
   "place": "(1)赤坂区民センター3階・4階",
   "ward": "港区",
@@ -57,7 +58,7 @@
  },
  {
   "title": "都立9庭園で最大級の紅葉を満喫! 小石川後楽園「深山紅葉を楽しむ」",
-  "date": "2026-12-01",
+  "date": "2026-11-30",
   "time": "09:00から17:00",
   "place": "小石川後楽園",
   "ward": "都立公園",
@@ -68,6 +69,20 @@
   "apply": "元ページで確認",
   "url": "https://www.tokyo-park.or.jp/event_search/event_57.html",
   "kind": "公園・自然"
+ },
+ {
+  "title": "子育て講座「ベビーマッサージ」",
+  "date": "2026-11-30",
+  "time": "10:00から10:45",
+  "place": "晴海児童館",
+  "ward": "中央区",
+  "target": "乳幼児親子向け(年齢は元ページで確認)",
+  "a2": 1,
+  "a4": 0,
+  "na": 0,
+  "apply": "11月4日(水曜日)より先着順にて受け付けます。",
+  "url": "https://www.city.chuo.lg.jp/a0025/kosodate/kosodate/shien/akachantengoku/akachantengokuevent.html",
+  "kind": "児童館・子育てひろば"
  },
  {
   "title": "晴海図書館 赤ちゃん向けおはなし会",
@@ -188,20 +203,6 @@
   "kind": "児童館・子育てひろば"
  },
  {
-  "title": "SAKANA&JAPAN FESTIVAL(魚ジャパンフェス)2026 in お台場",
-  "date": "2026-12-04",
-  "time": "",
-  "place": "江東区内(詳しくは元ページ)",
-  "ward": "江東区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://koto-kanko.jp/event/detail.php?eid=2333",
-  "kind": "まつり・季節の催し"
- },
- {
   "title": "「障害者週間ポスター原画展」を開催します",
   "date": "2026-12-04",
   "time": "08:00から23:00",
@@ -285,34 +286,6 @@
   "apply": "元ページで確認",
   "url": "https://www.jsf.or.jp/event/Xcard.html",
   "kind": "科学館・博物館・美術館"
- },
- {
-  "title": "クルーズEXPO 2026 東京",
-  "date": "2026-12-05",
-  "time": "",
-  "place": "江東区内(詳しくは元ページ)",
-  "ward": "江東区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://koto-kanko.jp/event/detail.php?eid=2395",
-  "kind": "区の催し"
- },
- {
-  "title": "KIBACO クリスマスパーク",
-  "date": "2026-12-05",
-  "time": "",
-  "place": "江東区内(詳しくは元ページ)",
-  "ward": "江東区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://koto-kanko.jp/event/detail.php?eid=2399",
-  "kind": "まつり・季節の催し"
  },
  {
   "title": "京橋図書館 赤ちゃんおはなし会",
@@ -459,20 +432,6 @@
   "kind": "音楽・舞台・映画"
  },
  {
-  "title": "エンターテイメント亀戸!Vol.44",
-  "date": "2026-12-06",
-  "time": "",
-  "place": "江東区内(詳しくは元ページ)",
-  "ward": "江東区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://koto-kanko.jp/event/detail.php?eid=2397",
-  "kind": "区の催し"
- },
- {
   "title": "Let's play! パラスポーツ・eスポーツちよだ2026",
   "date": "2026-12-06",
   "time": "10:00から16:00",
@@ -526,7 +485,6 @@
   "na": 0,
   "apply": "必要 申込フォームまたは電話で ファミリー・サポート・センター 電話:03-5662-0364 申し込み期間 2026年",
   "url": "https://www.city.edogawa.tokyo.jp/event/fs20261208.html",
-  "regular": 1,
   "kind": "区の催し"
  },
  {
@@ -1496,6 +1454,21 @@
   "kind": "公園・自然"
  },
  {
+  "title": "詳しく見る",
+  "date": "2026-12-26",
+  "time": "",
+  "place": "東京スカイツリー",
+  "ward": "墨田区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.tokyo-skytree.jp/event/newyear2027/",
+  "regular": 1,
+  "kind": "お店・商業施設"
+ },
+ {
   "title": "第40回くるみ割り人形",
   "date": "2026-12-26",
   "time": "",
@@ -1581,6 +1554,21 @@
   "apply": "元ページで確認",
   "url": "https://www.tokyo-zoo.net/ueno/news/11819/index.html",
   "kind": "動物園・水族館"
+ },
+ {
+  "title": "詳しく見る",
+  "date": "2027-01-01",
+  "time": "",
+  "place": "東京スカイツリー",
+  "ward": "墨田区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.tokyo-skytree.jp/lp/first-sunrise2027/",
+  "regular": 1,
+  "kind": "お店・商業施設"
  },
  {
   "title": "新年イベント「水族園のお正月2027」",
@@ -1709,7 +1697,6 @@
   "na": 0,
   "apply": "必要 申込フォームまたは電話で ファミリー・サポート・センター 電話:03-5662-0364 申し込み期間 2026年",
   "url": "https://www.city.edogawa.tokyo.jp/event/fs20270118.html",
-  "regular": 1,
   "kind": "区の催し"
  },
  {
@@ -1816,34 +1803,6 @@
   "kind": "公園・自然"
  },
  {
-  "title": "綾瀬車両基地 5000系見学会 開催日 :",
-  "date": "2027-02-13",
-  "time": "",
-  "place": "地下鉄博物館(葛西)",
-  "ward": "江戸川区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.chikahaku.jp/event/2026/tozai_line-2026-11.html",
-  "kind": "科学館・博物館・美術館"
- },
- {
-  "title": "TOYOSUインクルーシブステージ DAN!だん!ダンス",
-  "date": "2027-02-14",
-  "time": "",
-  "place": "江東区の文化センター",
-  "ward": "江東区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.kcf.or.jp/toyosu/event/detail/?id=9812",
-  "kind": "区の催し"
- },
- {
   "title": "世界センザンコウの日「センザンコウって知ってるかい?ーかたいウロコで身を守る、フシギな哺乳類のお話ー」を実施します",
   "date": "2027-02-17",
   "time": "",
@@ -1856,21 +1815,6 @@
   "apply": "元ページで確認",
   "url": "https://www.tokyo-zoo.net/ueno/news/11831/index.html",
   "kind": "動物園・水族館"
- },
- {
-  "title": "ファミリーサポート会員を募集します",
-  "date": "2027-02-19",
-  "time": "10:00から16:00",
-  "place": "はあとポート児童相談所 3階",
-  "ward": "江戸川区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "必要 申し込み期間 2026年10月20日(火曜日)から2027年2月18日(木曜日) 申し込み方法 申込フォームまたは",
-  "url": "https://www.city.edogawa.tokyo.jp/event/fs20270219.html",
-  "regular": 1,
-  "kind": "区の催し"
  },
  {
   "title": "世界野生生物の日のイベントを開催します",
