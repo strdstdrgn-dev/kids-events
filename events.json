@@ -1,7 +1,7 @@
 [
  {
   "title": "令和8年度 港区小学校理科研究作品展",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "time": "",
   "place": "みなと科学館",
   "ward": "港区",
@@ -15,7 +15,7 @@
  },
  {
   "title": "郷土歴史館特別展「港区の洋風建築と洋家具」を開催します",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "time": "",
   "place": "郷土歴史館2階特別展示室",
   "ward": "港区",
@@ -29,7 +29,7 @@
  },
  {
   "title": "詳しく見る",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "time": "",
   "place": "東京スカイツリー",
   "ward": "墨田区",
@@ -44,7 +44,7 @@
  },
  {
   "title": "Style体験受注会",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "time": "",
   "place": "アーバンドック ららぽーと豊洲",
   "ward": "江東区",
@@ -58,7 +58,7 @@
  },
  {
   "title": "「障害者週間ポスター原画展」を開催します",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "time": "06:00から23:00",
   "place": "(1)赤坂区民センター3階・4階",
   "ward": "港区",
@@ -72,7 +72,7 @@
  },
  {
   "title": "都立9庭園で最大級の紅葉を満喫! 小石川後楽園「深山紅葉を楽しむ」",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "time": "09:00から17:00",
   "place": "小石川後楽園",
   "ward": "都立公園",
@@ -83,36 +83,6 @@
   "apply": "元ページで確認",
   "url": "https://www.tokyo-park.or.jp/event_search/event_57.html",
   "kind": "公園・自然"
- },
- {
-  "title": "晴海図書館 赤ちゃん向けおはなし会",
-  "time": "11:00から11:20",
-  "place": "晴海図書館",
-  "ward": "中央区",
-  "target": "赤ちゃん向け",
-  "a2": 1,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.library.city.chuo.tokyo.jp/kidscontents?0&pid=4017",
-  "date": "2026-12-01",
-  "regular": 1,
-  "kind": "図書館"
- },
- {
-  "title": "京橋図書館 3歳からのおはなし会",
-  "time": "15:30から16:00",
-  "place": "京橋図書館 2階おはなしのへや",
-  "ward": "中央区",
-  "target": "3歳くらいから",
-  "a2": 0,
-  "a4": 1,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.library.city.chuo.tokyo.jp/kidscontents?0&pid=4017",
-  "date": "2026-12-01",
-  "regular": 1,
-  "kind": "図書館"
  },
  {
   "title": "つくっちゃおう",
@@ -1569,6 +1539,36 @@
   "apply": "元ページで確認",
   "url": "https://www.tokyo-zoo.net/ueno/news/11819/index.html",
   "kind": "動物園・水族館"
+ },
+ {
+  "title": "晴海図書館 赤ちゃん向けおはなし会",
+  "time": "11:00から11:20",
+  "place": "晴海図書館",
+  "ward": "中央区",
+  "target": "赤ちゃん向け",
+  "a2": 1,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.library.city.chuo.tokyo.jp/kidscontents?0&pid=4017",
+  "date": "2026-12-29",
+  "regular": 1,
+  "kind": "図書館"
+ },
+ {
+  "title": "京橋図書館 3歳からのおはなし会",
+  "time": "15:30から16:00",
+  "place": "京橋図書館 2階おはなしのへや",
+  "ward": "中央区",
+  "target": "3歳くらいから",
+  "a2": 0,
+  "a4": 1,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.library.city.chuo.tokyo.jp/kidscontents?0&pid=4017",
+  "date": "2026-12-29",
+  "regular": 1,
+  "kind": "図書館"
  },
  {
   "title": "詳しく見る",
