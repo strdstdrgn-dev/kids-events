@@ -1,7 +1,7 @@
 [
  {
   "title": "令和8年度 港区小学校理科研究作品展",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "time": "",
   "place": "みなと科学館",
   "ward": "港区",
@@ -15,7 +15,7 @@
  },
  {
   "title": "郷土歴史館特別展「港区の洋風建築と洋家具」を開催します",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "time": "",
   "place": "郷土歴史館2階特別展示室",
   "ward": "港区",
@@ -26,34 +26,6 @@
   "apply": "当日直接会場へ 関連リンク 広報みなと2026年10月15日号 郷土歴史館特別展「港区の洋風建築と洋家具」を開催します ",
   "url": "https://www.city.minato.tokyo.jp/kouhou/event/261024-kyodorekishikan.html",
   "kind": "科学館・博物館・美術館"
- },
- {
-  "title": "外遊び型みどりの子育てひろば（南砂三丁目公園）",
-  "date": "2026-12-10",
-  "time": "09:30から13:30",
-  "place": "南砂三丁目公園(南砂3丁目14番21号)",
-  "ward": "江東区",
-  "target": "乳幼児と保護者",
-  "a2": 1,
-  "a4": 1,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.city.koto.lg.jp/470700/midorikosodate2026a.html",
-  "kind": "児童館・子育てひろば"
- },
- {
-  "title": "たまごのおはなし会",
-  "date": "2026-12-10",
-  "time": "15:30から16:00",
-  "place": "晴海児童館",
-  "ward": "中央区",
-  "target": "乳幼児親子向け(年齢は元ページで確認)",
-  "a2": 1,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.city.chuo.lg.jp/a0025/kosodate/kosodate/shien/akachantengoku/akachantengokuevent.html",
-  "kind": "図書館"
  },
  {
   "title": "えこっくる江東クイズラリー（バージョン5）",
@@ -99,7 +71,21 @@
   "kind": "お店・商業施設"
  },
  {
-  "title": "あつまれ!俳句キッズ たのしく俳句をつくろう",
+  "title": "本日開催 「 宮坂榮一 生誕100年 昭和のこどもたちの遊び」ミュージアムトーク",
+  "date": "2026-12-12",
+  "time": "",
+  "place": "江東区の文化センター",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.kcf.or.jp/nakagawa/event/detail/?id=9912",
+  "kind": "区の催し"
+ },
+ {
+  "title": "本日開催 その他 あつまれ!俳句キッズ たのしく俳句をつくろう",
   "date": "2026-12-12",
   "time": "",
   "place": "江東区の文化センター",
@@ -456,6 +442,20 @@
   "apply": "12月3日(木曜日)から、あかちゃん天国窓口にて先着順で受付けます。",
   "url": "https://www.city.chuo.lg.jp/a0025/kosodate/kosodate/shien/akachantengoku/akachantengokuevent.html",
   "kind": "児童館・子育てひろば"
+ },
+ {
+  "title": "クリスマスを彩る、JARLL(ジャール)スノードーム POP UP STORE開催!",
+  "date": "2026-12-18",
+  "time": "",
+  "place": "アーバンドック ららぽーと豊洲",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://mitsui-shopping-park.com/lalaport/toyosu/event/3712725.html",
+  "kind": "お店・商業施設"
  },
  {
   "title": "ともだちつくろう！（松島コミュニティ会館）",
