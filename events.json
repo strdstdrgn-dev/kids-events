@@ -1,33 +1,5 @@
 [
  {
-  "title": "令和8年度 港区小学校理科研究作品展",
-  "date": "2026-12-11",
-  "time": "",
-  "place": "みなと科学館",
-  "ward": "港区",
-  "target": "どなたでも",
-  "a2": 1,
-  "a4": 1,
-  "na": 1,
-  "apply": "当日直接会場へ。",
-  "url": "https://www.city.minato.tokyo.jp/kouhou/event/261111-rikakenkyusakuhin.html",
-  "kind": "科学館・博物館・美術館"
- },
- {
-  "title": "郷土歴史館特別展「港区の洋風建築と洋家具」を開催します",
-  "date": "2026-12-11",
-  "time": "",
-  "place": "郷土歴史館2階特別展示室",
-  "ward": "港区",
-  "target": "どなたでも",
-  "a2": 1,
-  "a4": 1,
-  "na": 1,
-  "apply": "当日直接会場へ 関連リンク 広報みなと2026年10月15日号 郷土歴史館特別展「港区の洋風建築と洋家具」を開催します ",
-  "url": "https://www.city.minato.tokyo.jp/kouhou/event/261024-kyodorekishikan.html",
-  "kind": "科学館・博物館・美術館"
- },
- {
   "title": "えこっくる江東クイズラリー（バージョン5）",
   "date": "2026-12-12",
   "time": "",
@@ -43,18 +15,46 @@
   "kind": "公園・自然"
  },
  {
-  "title": "科学ライブショー「ユニバース」",
+  "title": "令和8年度 港区小学校理科研究作品展",
   "date": "2026-12-12",
   "time": "",
-  "place": "科学技術館(北の丸公園)",
-  "ward": "千代田区",
+  "place": "みなと科学館",
+  "ward": "港区",
+  "target": "どなたでも",
+  "a2": 1,
+  "a4": 1,
+  "na": 1,
+  "apply": "当日直接会場へ。",
+  "url": "https://www.city.minato.tokyo.jp/kouhou/event/261111-rikakenkyusakuhin.html",
+  "kind": "科学館・博物館・美術館"
+ },
+ {
+  "title": "郷土歴史館特別展「港区の洋風建築と洋家具」を開催します",
+  "date": "2026-12-12",
+  "time": "",
+  "place": "郷土歴史館2階特別展示室",
+  "ward": "港区",
+  "target": "どなたでも",
+  "a2": 1,
+  "a4": 1,
+  "na": 1,
+  "apply": "当日直接会場へ 関連リンク 広報みなと2026年10月15日号 郷土歴史館特別展「港区の洋風建築と洋家具」を開催します ",
+  "url": "https://www.city.minato.tokyo.jp/kouhou/event/261024-kyodorekishikan.html",
+  "kind": "科学館・博物館・美術館"
+ },
+ {
+  "title": "Style体験受注会",
+  "date": "2026-12-12",
+  "time": "",
+  "place": "アーバンドック ららぽーと豊洲",
+  "ward": "江東区",
   "target": "対象は元ページで確認",
   "a2": 0,
   "a4": 0,
   "na": 0,
   "apply": "元ページで確認",
-  "url": "https://www.jsf.or.jp/event/universe-12.html",
-  "kind": "科学館・博物館・美術館"
+  "url": "https://mitsui-shopping-park.com/lalaport/toyosu/event/3712704.html",
+  "kind": "お店・商業施設"
  },
  {
   "title": "キッズ Gap Holiday Workshop Event フェルトでつくろう!ホリデーオーナメント ワークショップ",
@@ -69,34 +69,6 @@
   "apply": "元ページで確認",
   "url": "https://mitsui-shopping-park.com/lalaport/toyosu/event/3710591.html",
   "kind": "お店・商業施設"
- },
- {
-  "title": "本日開催 「 宮坂榮一 生誕100年 昭和のこどもたちの遊び」ミュージアムトーク",
-  "date": "2026-12-12",
-  "time": "",
-  "place": "江東区の文化センター",
-  "ward": "江東区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.kcf.or.jp/nakagawa/event/detail/?id=9912",
-  "kind": "区の催し"
- },
- {
-  "title": "本日開催 その他 あつまれ!俳句キッズ たのしく俳句をつくろう",
-  "date": "2026-12-12",
-  "time": "",
-  "place": "江東区の文化センター",
-  "ward": "江東区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.kcf.or.jp/basho/event/detail/?id=9775",
-  "kind": "区の催し"
  },
  {
   "title": "12月おめでとうDAY",
@@ -170,6 +142,20 @@
   "apply": "不要",
   "url": "https://www.city.edogawa.tokyo.jp/event/261212nezumi-2.html",
   "kind": "音楽・舞台・映画"
+ },
+ {
+  "title": "たのしい手づくり工作体験コーナー",
+  "date": "2026-12-13",
+  "time": "",
+  "place": "科学技術館(北の丸公園)",
+  "ward": "千代田区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.jsf.or.jp/event/candle-202612.html",
+  "kind": "科学館・博物館・美術館"
  },
  {
   "title": "雪の結晶シールdeオリジナルグラスをつくろう",
@@ -916,6 +902,20 @@
   "url": "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/4/2026_quizrally_event_ver5.html",
   "regular": 1,
   "kind": "公園・自然"
+ },
+ {
+  "title": "科学ライブショー「ユニバース」",
+  "date": "2026-12-26",
+  "time": "",
+  "place": "科学技術館(北の丸公園)",
+  "ward": "千代田区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.jsf.or.jp/event/universe-12.html",
+  "kind": "科学館・博物館・美術館"
  },
  {
   "title": "詳しく見る",
