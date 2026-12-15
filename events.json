@@ -1,7 +1,7 @@
 [
  {
   "title": "郷土歴史館特別展「港区の洋風建築と洋家具」を開催します",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "time": "",
   "place": "郷土歴史館2階特別展示室",
   "ward": "港区",
@@ -15,7 +15,7 @@
  },
  {
   "title": "Style体験受注会",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "time": "",
   "place": "アーバンドック ららぽーと豊洲",
   "ward": "江東区",
@@ -25,20 +25,6 @@
   "na": 0,
   "apply": "元ページで確認",
   "url": "https://mitsui-shopping-park.com/lalaport/toyosu/event/3712704.html",
-  "kind": "お店・商業施設"
- },
- {
-  "title": "キッズ Gap Holiday Workshop Event フェルトでつくろう!ホリデーオーナメント ワークショップ",
-  "date": "2026-12-14",
-  "time": "",
-  "place": "アーバンドック ららぽーと豊洲",
-  "ward": "江東区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://mitsui-shopping-park.com/lalaport/toyosu/event/3710591.html",
   "kind": "お店・商業施設"
  },
  {
@@ -1028,6 +1014,20 @@
   "kind": "公園・自然"
  },
  {
+  "title": "家電リサイクルワールド 調査ミッションに挑戦!",
+  "date": "2027-01-05",
+  "time": "",
+  "place": "科学技術館(北の丸公園)",
+  "ward": "千代田区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.jsf.or.jp/event/20270105.html",
+  "kind": "科学館・博物館・美術館"
+ },
+ {
   "title": "晴海図書館 赤ちゃん向けおはなし会",
   "time": "11:00から11:20",
   "place": "晴海図書館",
@@ -1159,6 +1159,20 @@
   "url": "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/4/2026_quizrally_event_ver5.html",
   "regular": 1,
   "kind": "公園・自然"
+ },
+ {
+  "title": "「 宮坂榮一 生誕100年 昭和のこどもたちの遊び」ミュージアムトーク",
+  "date": "2027-01-09",
+  "time": "",
+  "place": "江東区の文化センター",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.kcf.or.jp/nakagawa/event/detail/?id=9919",
+  "kind": "区の催し"
  },
  {
   "title": "あつまれ!俳句キッズ たのしく俳句をつくろう",
@@ -1435,6 +1449,20 @@
   "url": "https://www.tokyo-skytree.jp/event/yoga2021/",
   "regular": 1,
   "kind": "お店・商業施設"
+ },
+ {
+  "title": "みどりの子育てひろば～冬の自然たんけん隊～",
+  "date": "2027-02-23",
+  "time": "10:00から11:30",
+  "place": "猿江恩賜公園(中央広場時計塔)",
+  "ward": "江東区",
+  "target": "1歳以上の幼児親子50人程度",
+  "a2": 1,
+  "a4": 1,
+  "na": 0,
+  "apply": "2027年2月5日(金曜日)から申込フォームよりご応募ください",
+  "url": "https://www.city.koto.lg.jp/470700/midorikosodate2026event3.html",
+  "kind": "児童館・子育てひろば"
  },
  {
   "title": "世界野生生物の日のイベントを開催します",
