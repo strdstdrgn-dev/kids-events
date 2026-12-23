@@ -1,7 +1,7 @@
 [
  {
   "title": "国際文化紹介展示「国際友好都市パリ市15区との交流」",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "time": "08:00から22:30",
   "place": "みなとパーク芝浦1階喫茶前広場・公園側アトリウム",
   "ward": "港区",
@@ -12,64 +12,6 @@
   "apply": "当日直接会場へ。",
   "url": "https://www.city.minato.tokyo.jp/kouhou/event/20261215-paris15koryu.html",
   "kind": "公園・自然"
- },
- {
-  "title": "つくってみよう",
-  "date": "2026-12-22",
-  "time": "10:00から15:00",
-  "place": "新川児童館",
-  "ward": "中央区",
-  "target": "乳幼児親子向け(年齢は元ページで確認)",
-  "a2": 1,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.city.chuo.lg.jp/a0025/kosodate/kosodate/shien/akachantengoku/akachantengokuevent.html",
-  "kind": "児童館・子育てひろば"
- },
- {
-  "title": "晴海図書館 赤ちゃん向けおはなし会",
-  "time": "11:00から11:20",
-  "place": "晴海図書館",
-  "ward": "中央区",
-  "target": "赤ちゃん向け",
-  "a2": 1,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.library.city.chuo.tokyo.jp/kidscontents?0&pid=4017",
-  "date": "2026-12-22",
-  "regular": 1,
-  "kind": "図書館"
- },
- {
-  "title": "京橋図書館 3歳からのおはなし会",
-  "time": "15:30から16:00",
-  "place": "京橋図書館 2階おはなしのへや",
-  "ward": "中央区",
-  "target": "3歳くらいから",
-  "a2": 0,
-  "a4": 1,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.library.city.chuo.tokyo.jp/kidscontents?0&pid=4017",
-  "date": "2026-12-22",
-  "regular": 1,
-  "kind": "図書館"
- },
- {
-  "title": "東雲児童館「クリスマスコンサート」",
-  "date": "2026-12-22",
-  "time": "16:00から16:45",
-  "place": "東雲児童館",
-  "ward": "江東区",
-  "target": "乳幼児~小・中学生、高校生世代 定員:100人(先着、付き添いの方を含みます。)",
-  "a2": 1,
-  "a4": 1,
-  "na": 0,
-  "apply": "東雲児童館へお電話または児童館窓口にてお申込みください。 12月8日(火曜日)9時から受付開始(定員に到達次第終了)",
-  "url": "https://www.city.koto.lg.jp/281000/shinonome0812.html",
-  "kind": "児童館・子育てひろば"
  },
  {
   "title": "日本橋図書館 0〜2歳おはなし会",
@@ -230,6 +172,34 @@
   "url": "https://www.tokyo-skytree.jp/event/newyear2027/",
   "regular": 1,
   "kind": "お店・商業施設"
+ },
+ {
+  "title": "御礼 舞踊 第40回くるみ割り人形",
+  "date": "2026-12-26",
+  "time": "",
+  "place": "~",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.kcf.or.jp/tiara/event/detail/?id=9826",
+  "kind": "区の催し"
+ },
+ {
+  "title": "第40回くるみ割り人形",
+  "date": "2026-12-26",
+  "time": "",
+  "place": "~",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.kcf.or.jp/koto/event/detail/?id=9831",
+  "kind": "区の催し"
  },
  {
   "title": "京橋図書館 赤ちゃんおはなし会",
@@ -716,6 +686,34 @@
   "kind": "公園・自然"
  },
  {
+  "title": "「 宮坂榮一 生誕100年 昭和のこどもたちの遊び」ミュージアムトーク",
+  "date": "2027-01-09",
+  "time": "",
+  "place": "江東区の文化センター",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.kcf.or.jp/nakagawa/event/detail/?id=9919",
+  "kind": "区の催し"
+ },
+ {
+  "title": "あつまれ!俳句キッズ たのしく俳句をつくろう",
+  "date": "2027-01-09",
+  "time": "",
+  "place": "江東区の文化センター",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.kcf.or.jp/basho/event/detail/?id=9893",
+  "kind": "区の催し"
+ },
+ {
   "title": "【東砂第二児童館】新春おたのしみ会「大判すごろく」",
   "date": "2027-01-09",
   "time": "10:30から11:20",
@@ -1109,6 +1107,36 @@
   "kind": "児童館・子育てひろば"
  },
  {
+  "title": "晴海図書館 赤ちゃん向けおはなし会",
+  "time": "11:00から11:20",
+  "place": "晴海図書館",
+  "ward": "中央区",
+  "target": "赤ちゃん向け",
+  "a2": 1,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.library.city.chuo.tokyo.jp/kidscontents?0&pid=4017",
+  "date": "2027-01-19",
+  "regular": 1,
+  "kind": "図書館"
+ },
+ {
+  "title": "京橋図書館 3歳からのおはなし会",
+  "time": "15:30から16:00",
+  "place": "京橋図書館 2階おはなしのへや",
+  "ward": "中央区",
+  "target": "3歳くらいから",
+  "a2": 0,
+  "a4": 1,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.library.city.chuo.tokyo.jp/kidscontents?0&pid=4017",
+  "date": "2027-01-19",
+  "regular": 1,
+  "kind": "図書館"
+ },
+ {
   "title": "わーく♪たいむ「ひっぱりチェーン」",
   "date": "2027-01-20",
   "time": "09:30から11:00",
@@ -1249,6 +1277,20 @@
   "apply": "詳細は関連リンクをご参照ください。 関連リンク 広報みなと2026年12月1日号 生物多様性みなとフォーラム みなと生物",
   "url": "https://www.city.minato.tokyo.jp/kouhou/event/20270124.html",
   "regular": 1,
+  "kind": "区の催し"
+ },
+ {
+  "title": "多文化共生「災害に備える 炊き出し体験 」 Multicultural Coexistence TRIAL TAKIDASHI EVENT",
+  "date": "2027-01-24",
+  "time": "",
+  "place": "江東区の文化センター",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.kcf.or.jp/sogo/event/detail/?id=9898",
   "kind": "区の催し"
  },
  {
@@ -1408,6 +1450,20 @@
   "kind": "区の催し"
  },
  {
+  "title": "TOYOSUインクルーシブステージ DAN!だん!ダンス",
+  "date": "2027-02-14",
+  "time": "",
+  "place": "江東区の文化センター",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.kcf.or.jp/toyosu/event/detail/?id=9812",
+  "kind": "区の催し"
+ },
+ {
   "title": "世界センザンコウの日「センザンコウって知ってるかい?ーかたいウロコで身を守る、フシギな哺乳類のお話ー」を実施します",
   "date": "2027-02-17",
   "time": "",
@@ -1464,6 +1520,20 @@
   "url": "https://www.tokyo-skytree.jp/event/yoga2021/",
   "regular": 1,
   "kind": "お店・商業施設"
+ },
+ {
+  "title": "東京シティ・フィルのコンサートバンビーニ",
+  "date": "2027-02-23",
+  "time": "",
+  "place": "亀戸文化センター カメリアホール",
+  "ward": "江東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.kcf.or.jp/kameido/event/detail/?id=9876",
+  "kind": "音楽・舞台・映画"
  },
  {
   "title": "みどりの子育てひろば～冬の自然たんけん隊～",
