@@ -1,47 +1,5 @@
 [
  {
-  "title": "国際文化紹介展示「国際友好都市パリ市15区との交流」",
-  "date": "2026-12-25",
-  "time": "08:00から22:30",
-  "place": "みなとパーク芝浦1階喫茶前広場・公園側アトリウム",
-  "ward": "港区",
-  "target": "どなたでも",
-  "a2": 1,
-  "a4": 1,
-  "na": 1,
-  "apply": "当日直接会場へ。",
-  "url": "https://www.city.minato.tokyo.jp/kouhou/event/20261215-paris15koryu.html",
-  "kind": "公園・自然"
- },
- {
-  "title": "千田児童館「乳幼児クリスマス会 ～今年もサンタさんがやってくる☆～」",
-  "date": "2026-12-25",
-  "time": "11:15から11:45",
-  "place": "千田児童館",
-  "ward": "江東区",
-  "target": "乳幼児と保護者 定員:各回25組(先着)",
-  "a2": 1,
-  "a4": 1,
-  "na": 0,
-  "apply": "こうとうおやこ手帳でお申込みください。 12月1日(火曜日)9時から受付開始(定員に到達次第終了します。)",
-  "url": "https://www.city.koto.lg.jp/281000/senda0812.html",
-  "kind": "児童館・子育てひろば"
- },
- {
-  "title": "おおきくなったかな",
-  "date": "2026-12-25",
-  "time": "15:30から16:30",
-  "place": "晴海児童館",
-  "ward": "中央区",
-  "target": "乳幼児親子向け(年齢は元ページで確認)",
-  "a2": 1,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.city.chuo.lg.jp/a0025/kosodate/kosodate/shien/akachantengoku/akachantengokuevent.html",
-  "kind": "児童館・子育てひろば"
- },
- {
   "title": "えこっくる江東クイズラリー（バージョン5）",
   "date": "2026-12-26",
   "time": "",
@@ -112,6 +70,20 @@
   "apply": "元ページで確認",
   "url": "https://www.kcf.or.jp/koto/event/detail/?id=9831",
   "kind": "区の催し"
+ },
+ {
+  "title": "国際文化紹介展示「国際友好都市パリ市15区との交流」",
+  "date": "2026-12-26",
+  "time": "08:00から22:30",
+  "place": "みなとパーク芝浦1階喫茶前広場・公園側アトリウム",
+  "ward": "港区",
+  "target": "どなたでも",
+  "a2": 1,
+  "a4": 1,
+  "na": 1,
+  "apply": "当日直接会場へ。",
+  "url": "https://www.city.minato.tokyo.jp/kouhou/event/20261215-paris15koryu.html",
+  "kind": "公園・自然"
  },
  {
   "title": "京橋図書館 赤ちゃんおはなし会",
@@ -318,6 +290,20 @@
   "url": "https://www.tokyo-skytree.jp/lp/first-sunrise2027/",
   "regular": 1,
   "kind": "お店・商業施設"
+ },
+ {
+  "title": "上野囃子保存会「獅子舞」をおこないます",
+  "date": "2027-01-02",
+  "time": "",
+  "place": "上野動物園",
+  "ward": "台東区",
+  "target": "対象は元ページで確認",
+  "a2": 0,
+  "a4": 0,
+  "na": 0,
+  "apply": "元ページで確認",
+  "url": "https://www.tokyo-zoo.net/ueno/news/14859/index.html",
+  "kind": "動物園・水族館"
  },
  {
   "title": "新年イベント「水族園のお正月2027」",
