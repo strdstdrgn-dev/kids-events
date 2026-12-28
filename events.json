@@ -1,22 +1,7 @@
 [
  {
-  "title": "えこっくる江東クイズラリー（バージョン5）",
-  "date": "2026-12-27",
-  "time": "",
-  "place": "えこっくる江東(潮見1丁目29番7号)",
-  "ward": "江東区",
-  "target": "どなたでも(小学3年生以下は要保護者同伴)",
-  "a2": 1,
-  "a4": 1,
-  "na": 1,
-  "apply": "申込不要。当日直接会場(えこっくる江東2階事務室)へ。",
-  "url": "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/4/2026_quizrally_event_ver5.html",
-  "regular": 1,
-  "kind": "公園・自然"
- },
- {
   "title": "詳しく見る",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "time": "",
   "place": "東京スカイツリー",
   "ward": "墨田区",
@@ -28,34 +13,6 @@
   "url": "https://www.tokyo-skytree.jp/event/newyear2027/",
   "regular": 1,
   "kind": "お店・商業施設"
- },
- {
-  "title": "両生爬虫類館 企画展示「カメカメエブリバディ」",
-  "date": "2026-12-27",
-  "time": "",
-  "place": "上野動物園",
-  "ward": "台東区",
-  "target": "対象は元ページで確認",
-  "a2": 0,
-  "a4": 0,
-  "na": 0,
-  "apply": "元ページで確認",
-  "url": "https://www.tokyo-zoo.net/ueno/news/11819/index.html",
-  "kind": "動物園・水族館"
- },
- {
-  "title": "国際文化紹介展示「国際友好都市パリ市15区との交流」",
-  "date": "2026-12-27",
-  "time": "08:00から22:30",
-  "place": "みなとパーク芝浦1階喫茶前広場・公園側アトリウム",
-  "ward": "港区",
-  "target": "どなたでも",
-  "a2": 1,
-  "a4": 1,
-  "na": 1,
-  "apply": "当日直接会場へ。",
-  "url": "https://www.city.minato.tokyo.jp/kouhou/event/20261215-paris15koryu.html",
-  "kind": "公園・自然"
  },
  {
   "title": "晴海図書館 赤ちゃん向けおはなし会",
